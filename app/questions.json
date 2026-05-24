@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "Tell me about the problem you're solving. Why does it matter, and why does it matter right now?",
+    "tip": "Investors fund urgency. The 'why now' is as important as the 'what.' Point to a shift — regulatory, behavioral, or technological — that makes this the right moment.",
+    "category": "motivation"
+  },
+  {
+    "id": 2,
+    "question": "Who is your target customer, and how did you validate that this is a real, painful problem for them?",
+    "tip": "Name a specific person, not a demographic. 'Mid-size SaaS companies with 50-200 employees whose finance team reconciles in spreadsheets' beats 'SMBs.' Specificity = credibility.",
+    "category": "strengths"
+  },
+  {
+    "id": 3,
+    "question": "Walk me through your business model. How do you make money, and what does the unit economics look like?",
+    "tip": "Know your LTV:CAC ratio cold. If you don't have real numbers yet, be honest and show your assumptions. Investors respect founders who know what they don't know.",
+    "category": "strengths"
+  },
+  {
+    "id": 4,
+    "question": "What's your unfair advantage — the thing that makes you uniquely positioned to win this market?",
+    "tip": "This is NOT about features. It's about moat: proprietary data, network effects, a distribution channel no one else has, or deep domain expertise. What would be hard for a well-funded competitor to replicate?",
+    "category": "culture-fit"
+  },
+  {
+    "id": 5,
+    "question": "How big is the market opportunity? Walk me through your TAM, SAM, and SOM.",
+    "tip": "Bottom-up beats top-down. 'There are 400K companies in this category, we can reach 10% at $X/year' is more convincing than '5% of a $50B market.' Show your work.",
+    "category": "leadership"
+  },
+  {
+    "id": 6,
+    "question": "What traction do you have? Revenue, users, pilots, LOIs — tell me what's real.",
+    "tip": "Lead with your strongest number. If it's early, show momentum — month-over-month growth matters more than absolute size. Investors fund trajectories, not snapshots.",
+    "category": "strengths"
+  },
+  {
+    "id": 7,
+    "question": "Tell me about your team. Why are you and your co-founders the right people to build this?",
+    "tip": "Connect your backgrounds directly to the problem. 'I spent 8 years in this industry and hit this wall myself' is a powerful origin story. Investors bet on founders first.",
+    "category": "transition-story"
+  },
+  {
+    "id": 8,
+    "question": "What does your go-to-market strategy look like for the first 12 months?",
+    "tip": "Be specific about your first 100 customers: who they are, how you reach them, and what the sales cycle looks like. Vague GTM is one of the most common pitch red flags.",
+    "category": "leadership"
+  },
+  {
+    "id": 9,
+    "question": "What are the biggest risks to this business — and how are you thinking about them?",
+    "tip": "Don't dodge this. Investors who like you will find the risks anyway. Your job is to show you've thought harder about them than they have. Name the top two or three and what you're doing to de-risk each.",
+    "category": "failure"
+  },
+  {
+    "id": 10,
+    "question": "What are you raising, what's the use of funds, and what milestones will this round get you to?",
+    "tip": "'We're raising $1.5M to reach $50K MRR and prove our enterprise channel — positioning us for a Series A in 18 months' is a story. A number alone is not.",
+    "category": "motivation"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "Tell me about a marketing campaign you led that didn't perform as expected. What happened, and what did you change as a result?",
+    "tip": "Don't shy away from the failure — interviewers want to see self-awareness and adaptability. Lead with what you learned, not just what went wrong.",
+    "category": "failure"
+  },
+  {
+    "id": 2,
+    "question": "How do you use data to make marketing decisions? Walk me through a specific example where the numbers changed your direction.",
+    "tip": "Name a real metric — CAC, conversion rate, engagement drop — and show how you interpreted it and acted. Specificity signals competence.",
+    "category": "strengths"
+  },
+  {
+    "id": 3,
+    "question": "How do you translate a complex or technical product into messaging that resonates with a non-technical buyer?",
+    "tip": "This is the core skill of tech marketing. Show a real example: what was the product, who was the audience, and how did you bridge the gap?",
+    "category": "strengths"
+  },
+  {
+    "id": 4,
+    "question": "Walk me through how you'd build a content strategy from scratch for a product you know nothing about yet.",
+    "tip": "Interviewers love process questions. Show your framework: audience research → competitive analysis → channel selection → content pillars → measurement. Adapt as you go.",
+    "category": "leadership"
+  },
+  {
+    "id": 5,
+    "question": "Tell me about a time you needed buy-in from engineering, product, or sales on a marketing initiative. How did you get everyone aligned?",
+    "tip": "Cross-functional influence is huge in tech. Show that you understand other teams' priorities — and that you meet people where they are.",
+    "category": "leadership"
+  },
+  {
+    "id": 6,
+    "question": "How do you measure the success of a brand awareness campaign, where the impact isn't always direct or immediate?",
+    "tip": "Acknowledge the ambiguity honestly, then show how you'd define proxies: share of voice, search volume lift, social sentiment, assisted conversions. Thoughtfulness here stands out.",
+    "category": "culture-fit"
+  },
+  {
+    "id": 7,
+    "question": "How would you approach launching a new product in a crowded tech market where the category already has strong incumbents?",
+    "tip": "This is a strategy question. Think out loud: ICP narrowing, POV differentiation, owned-channel leverage, community. Show you can find the gap.",
+    "category": "motivation"
+  },
+  {
+    "id": 8,
+    "question": "What's a skill or perspective from an earlier chapter of your career that makes you a stronger marketer today?",
+    "tip": "This is your transferable-skills moment. Don't be shy about a non-linear path — it's a feature. Reframe past experience as hard-won perspective others don't have.",
+    "category": "transition-story"
+  },
+  {
+    "id": 9,
+    "question": "How do you stay current with fast-moving changes in the tech and marketing landscape — new platforms, AI tools, algorithm shifts?",
+    "tip": "Name actual sources — newsletters, communities, creators you follow. This signals genuine curiosity, not just job-interview talk.",
+    "category": "culture-fit"
+  },
+  {
+    "id": 10,
+    "question": "What's a marketing trend or best practice you think is overrated right now — and why?",
+    "tip": "This question rewards honest opinions over safe answers. Take a real stance. Interviewers remember candidates who make them think.",
+    "category": "culture-fit"
+  }
+]
